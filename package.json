@@ -1,0 +1,20 @@
+{
+  "name": "baqala-manager",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "تطبيق إدارة محل بقالة: بيع بالباركود، مصروفات، جرد، تقارير PDF، ونسخ احتياطي",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node scripts/gen-icons.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@zxing/browser": "^0.1.5",
+    "@zxing/library": "^0.21.3"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}

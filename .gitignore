@@ -1,0 +1,25 @@
+# تبعيات
+node_modules/
+
+# مخرجات البناء
+dist/
+dist-ssr/
+
+# أيقونات مولّدة
+public/icons/icon-192.png
+public/icons/icon-512.png
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+
+# ملفات محلية
+*.local
+.env
+.env.*
+!.env.example
+
+# محررات
+.vscode/*
+!.vscode/extensions.json
+.idea/
